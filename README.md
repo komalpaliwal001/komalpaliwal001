@@ -1,22 +1,50 @@
-## Hi 👋, I'm Komal Paliwal
+<p align="center">
+  <img src="./assets/banner.png" alt="AI/ML and Generative AI architecture — GenAI, RAG, Agentic AI and enterprise AI" width="100%" />
+</p>
 
-### AI & Generative AI Engineer | Technical Team Lead | Full-Stack Developer
-
-Building intelligent applications and scalable enterprise solutions.
-
+<h1 align="center">Hi 👋, I'm Komal Paliwal</h1>
+<h3 align="center">AI/ML & Generative AI Engineer | Technical Team Lead | AI Solutions Architecture</h3>
+<p align="center">Building intelligent, scalable and enterprise-ready applications.</p>
+<p align="center">
+  <a href="https://github.com/komalpaliwal001"><img src="https://img.shields.io/badge/GitHub-komalpaliwal001-181717?style=for-the-badge&logo=github" alt="GitHub" /></a>
+</p>
 
 ## 👩‍💻 About Me
 
-I am a technology professional with 5+ years of software engineering experience and an M.Tech in Applied Artificial Intelligence from Visvesvaraya National Institute of Technology (VNIT), Nagpur.
+I am an AI/ML and Generative AI professional and Technical Team Lead with 5+ years of software engineering experience and an M.Tech in Applied Artificial Intelligence from VNIT Nagpur. I combine AI model development, intelligent automation and enterprise software engineering to solve real-world problems.
 
-My background combines full-stack development, technical leadership, artificial intelligence and enterprise application development. I am passionate about bridging traditional software engineering with modern AI technologies to solve real-world problems.
+- Build AI agents and intelligent application workflows.
+- Develop custom machine learning and deep learning classification models from scratch.
+- Work with ChromaDB, Pinecone and Supabase for vector storage and retrieval.
+- Develop ML workflows with MLRun and integrate models into applications through FastAPI.
+- Lead technical teams and deliver full-stack applications, APIs and enterprise integrations.
 
-- 🤖 Focused on Artificial Intelligence, Machine Learning, Generative AI and AI Agents.
-- 💻 Experienced in enterprise web applications, REST APIs and third-party integrations.
-- 👥 Experienced in technical leadership and software development lifecycles.
-- 🔬 Research interests include Deep Learning, Computer Vision, NLP and emotion recognition.
-- 🌱 Exploring RAG, Agentic AI, LLMOps and scalable AI architectures.
-- 🤝 Open to AI engineering, technical leadership and collaborative opportunities.
+## 🎯 Core Expertise
+
+| Area | Capabilities |
+| --- | --- |
+| Agentic AI & GenAI | AI agents, intelligent workflows, LLM-powered applications |
+| ML & Deep Learning | Classification, feature engineering, custom CNNs, transfer learning, model evaluation |
+| Vector Search | ChromaDB, Pinecone, Supabase, embeddings and semantic retrieval |
+| MLOps | MLRun, model training, evaluation and API-based serving |
+| Enterprise Engineering | Technical leadership, full-stack development, REST APIs, SSO and SQL databases |
+
+## 🚀 Selected Projects
+
+| Project | Description | Technologies |
+| --- | --- | --- |
+| Occluded Facial Emotion Recognition | M.Tech research on classifying seven emotions using the visible upper face under mask occlusion, with a custom-prepared dataset. | Python, CNN, VGG16, TensorFlow, OpenCV, FastAPI |
+| [Speech-to-Text & Audio Emotion Recognition](https://github.com/komalpaliwal001/STT-ERP-project) | Audio transcription and emotion classification using acoustic features and machine learning models. | Python, Librosa, Wav2Vec2, Scikit-learn, CNN, FastAPI |
+| Agentic AI Solutions | Hands-on development of AI agents and intelligent application workflows. | Agentic AI, Generative AI |
+| Custom Classification Models | Built classification models from scratch, including data preprocessing, feature engineering, training and evaluation using accuracy and confusion matrices. | Python, Scikit-learn, TensorFlow, Keras, Random Forest, SVM, Decision Tree, CNN |
+| Enterprise Web Applications | Development and maintenance of enterprise websites, custom modules, APIs and integrations. | Drupal, PHP, Laravel, React, SQL |
+
+## 🎓 Education
+
+**Master of Technology (M.Tech) — Applied Artificial Intelligence**  
+Visvesvaraya National Institute of Technology (VNIT), Nagpur, India
+
+Research focus: Facial emotion recognition under partial facial occlusion using deep learning and transfer learning.
 
 ## 🛠️ Technical Skills
 
@@ -28,7 +56,29 @@ My background combines full-stack development, technical leadership, artificial 
 ![Scikit Learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
 ![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white)
 
-Deep Learning · CNNs · Transfer Learning · NLP · Computer Vision · Speech Processing · AI Agents
+Deep Learning · CNNs · Transfer Learning · NLP · Computer Vision · Speech Processing · Supervised Learning · Classification · Feature Engineering · Model Evaluation
+
+### Generative AI & Agentic AI
+
+![Agentic AI](https://img.shields.io/badge/Agentic_AI-6B46C1?style=flat-square)
+![Generative AI](https://img.shields.io/badge/Generative_AI-412991?style=flat-square)
+![RAG](https://img.shields.io/badge/RAG-2563EB?style=flat-square)
+
+Hands-on development of AI agents, intelligent automation and AI-powered application workflows. Professional focus includes LLM integration, embeddings, semantic retrieval and retrieval-augmented generation (RAG).
+
+### Vector Databases & Semantic Search
+
+![ChromaDB](https://img.shields.io/badge/ChromaDB-F5A623?style=flat-square)
+![Pinecone](https://img.shields.io/badge/Pinecone-000000?style=flat-square)
+![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=white)
+
+ChromaDB · Pinecone · Supabase (PostgreSQL / pgvector)
+
+### MLOps & Model Development
+
+![MLRun](https://img.shields.io/badge/MLRun-0078D4?style=flat-square)
+
+MLRun · Model Training · Data Preprocessing · Feature Extraction · Model Evaluation · Model Deployment
 
 ### Full-Stack Development
 
@@ -44,10 +94,10 @@ Deep Learning · CNNs · Transfer Learning · NLP · Computer Vision · Speech P
 
 REST APIs · SSO · CMS · Custom Modules · System Integration · Unit Testing
 
-### Databases, Cloud & Tools
+### Relational Databases, Cloud & Tools
 
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
-![SQL Server](https://img.shields.io/badge/MS_SQL-CC2927?style=flat-square)
+![SQL Server](https://img.shields.io/badge/Microsoft_SQL_Server-CC2927?style=flat-square)
 ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
 ![AWS](https://img.shields.io/badge/AWS_EC2-232F3E?style=flat-square)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
@@ -56,43 +106,24 @@ REST APIs · SSO · CMS · Custom Modules · System Integration · Unit Testing
 
 Pantheon Hosting · Deployment · Debugging · Performance Optimization
 
-## 🚀 Selected Projects
+## 💼 Enterprise Engineering
 
-| Project | Description | Technologies |
-| --- | --- | --- |
-| Occluded Facial Emotion Recognition | M.Tech research on classifying seven emotions using the visible upper face under mask occlusion, with a custom-prepared dataset. | Python, CNN, VGG16, TensorFlow, OpenCV, FastAPI |
-| Speech-to-Text & Audio Emotion Recognition | Audio transcription and emotion classification using acoustic features and machine learning models. | Python, Librosa, Wav2Vec2, Scikit-learn, CNN, FastAPI |
-| AI Agents | Development of AI-powered agents for application workflows. | Artificial Intelligence, Generative AI |
-| Enterprise Web Applications | Development and maintenance of enterprise websites, custom modules, APIs and integrations. | Drupal, PHP, Laravel, React, SQL |
+Experience developing enterprise Drupal and Laravel applications, custom modules, REST APIs, SSO integrations, database-backed services and React/Node.js applications. My software engineering background supports the integration of AI capabilities into existing business systems.
 
-## 🎓 Education
+## 🔭 Professional Focus
 
-**Master of Technology (M.Tech) — Applied Artificial Intelligence**  
-Visvesvaraya National Institute of Technology (VNIT), Nagpur, India
+Enterprise AI architecture, retrieval-augmented generation (RAG), MLOps and LLMOps, reliable AI applications and cloud-based deployment. Interested in extending AI solutions across AWS and Azure environments.
 
-Research focus: Facial emotion recognition under partial facial occlusion using deep learning and transfer learning.
+## 📊 GitHub Activity
 
-## 💼 Professional Focus
+[Explore my repositories](https://github.com/komalpaliwal001?tab=repositories) · [View my GitHub profile and contributions](https://github.com/komalpaliwal001)
 
-- AI-powered applications and intelligent automation
-- Generative AI, RAG and agentic systems
-- Enterprise application architecture and API development
-- Technical leadership, code quality and maintainable software
-- Scalable deployment and integration of AI models
+## 🤝 Connect & Collaborate
 
-<!--  ## 📊 GitHub Activity
-
-Replace YOUR_GITHUB_USERNAME with your GitHub username, then remove the comment markers around the following lines to enable the cards. These cards depend on external services.
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=transparent" alt="GitHub statistics" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&theme=transparent" alt="Top languages" />
-</p>
--->
-
-## 🤝 Connect With Me
+Open to AI/ML engineering, Generative AI, Agentic AI, technical leadership and enterprise AI architecture opportunities.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/komal-paliwal-1672641aa/)
 [![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:komalbagora001@gmail.com)
 
-
-Open to professional collaborations, AI research and innovative software engineering projects.
+---
+<p align="center"><i>Build. Solve. Transform.</i></p>
